@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Звір-акордеон</title>
+<meta name="description" content="Тягни звіра, і він заграє «Щедрик». Ну, як зможе.">
+<meta property="og:title" content="Звір-акордеон">
+<meta property="og:description" content="Тягни звіра, і він заграє «Щедрик». Ну, як зможе.">
+<meta name="theme-color" content="#f5b833">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="asleep">
+<main id="stage">
+  <canvas id="beast" aria-label="Звір-акордеон. Тягніть його вгору та вниз або натискайте стрілки"></canvas>
+  <p id="hint" role="status"></p>
+  <div id="count" aria-hidden="true"></div>
+  <div id="bar" aria-hidden="true"><i></i></div>
+</main>
+<div id="keys" hidden>
+  <div id="notes" class="row" role="group" aria-label="Ноти"></div>
+  <div id="chords" class="row" role="group" aria-label="Акорди"></div>
+</div>
+<footer>
+  <div class="modes" role="group" aria-label="Режим">
+    <button id="song" aria-pressed="true">Щедрик</button>
+    <button id="free" aria-pressed="false">Вільна гра</button>
+  </div>
+  <label class="voice"><span>Звір</span>
+    <select id="funny">
+      <option value="11">скрип + рик</option>
+      <option value="10">скрип</option>
+      <option value="01">рик</option>
+      <option value="00">без</option>
+    </select>
+  </label>
+  <button id="take" class="main">Дубль 15 с</button>
+  <button id="share">Поділитися</button>
+</footer>
+<div id="intro">
+  <button id="wake" class="main">Розбудити звіра</button>
+  <p>Зі звуком смішніше</p>
+</div>
+<script src="app.js" type="module"></script>
+</body>
+</html>
